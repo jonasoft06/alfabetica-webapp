@@ -2,6 +2,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 
 import {
   HoverCard,
@@ -27,9 +28,11 @@ export function HelpHoverCard({ children }: HelpHoverProps) {
           onBlur={() => setOpen(false)}
           onClick={() => setOpen(true)}
         >
-          <img
+          <Image
             src="/svg/quote/form/icon-more-info.svg"
             alt=""
+            width={16}
+            height={16}
             className="h-4 w-4"
           />
         </button>

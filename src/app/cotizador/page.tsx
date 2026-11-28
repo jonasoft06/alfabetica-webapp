@@ -9,6 +9,9 @@ export const metadata: Metadata = {
   title: "Cotizador",
   description:
     "Solicita una propuesta personalizada para tu proyecto editorial. Cuéntanos los detalles de tu publicación y te ayudamos a encontrar la mejor solución.",
+  alternates: {
+    canonical: "/cotizador",
+  },
 };
 
 export default function QuotePage() {
