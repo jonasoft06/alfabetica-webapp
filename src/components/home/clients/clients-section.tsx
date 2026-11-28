@@ -12,7 +12,7 @@ export function ClientsSection() {
             alt=""
             aria-hidden="true"
             width={320}
-            height={80}
+            height={74}
             unoptimized
             className="h-auto w-64 max-w-none lg:w-80"
           />

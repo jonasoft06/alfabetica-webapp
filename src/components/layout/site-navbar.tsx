@@ -13,8 +13,8 @@ export function SiteNavbar() {
           <Image
             src="/svg/home/hero/logo_alfabetica.svg"
             alt="Alfabética"
-            width={150}
-            height={32}
+            width={162}
+            height={25}
             priority
             className="h-auto w-[150px] xl:w-[210px]"
           />

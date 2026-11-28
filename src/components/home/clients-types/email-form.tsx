@@ -28,7 +28,7 @@ export default function DownloadBlock() {
           src="/svg/home/clients-types/button-clients.svg"
           alt=""
           width={280}
-          height={280}
+          height={292}
           className="h-auto w-56 max-w-none animate-slow-spin xl:w-64"
         />
         <div className="absolute flex flex-col items-center gap-2 text-center">
@@ -43,7 +43,7 @@ export default function DownloadBlock() {
             src="/svg/home/clients-types/arrow-clients.svg"
             alt=""
             width={24}
-            height={40}
+            height={42}
             className="max-w-none"
           />
         </div>

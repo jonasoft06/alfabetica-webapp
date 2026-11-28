@@ -120,8 +120,8 @@ export default function HowWeWork() {
             src="/svg/brand/character-illustration-work.svg"
             alt=""
             aria-hidden="true"
-            width={200}
-            height={180}
+            width={146}
+            height={111}
             unoptimized
             className="pt-20 pr-5 hidden w-40 max-w-none lg:block xl:w-40"
           />
@@ -146,7 +146,7 @@ export default function HowWeWork() {
               alt=""
               aria-hidden="true"
               width={300}
-              height={300}
+              height={312}
               unoptimized
               className="absolute top-[30%] left-[110%] z-0 w-[140%] max-w-none -translate-y-[56%]"
             />
@@ -168,7 +168,7 @@ export default function HowWeWork() {
               alt=""
               aria-hidden="true"
               width={120}
-              height={120}
+              height={116}
               unoptimized
               className="absolute top-1/2 z-0 w-[160%] max-w-none -translate-x-[90%] -translate-y-1/2"
             />

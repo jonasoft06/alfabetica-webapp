@@ -17,8 +17,8 @@ export default function HeroCharacter() {
         src="/svg/brand/character-illustration.svg"
         alt="Ilustración de una persona bajo un libro abierto"
         priority
-        width={220}
-        height={160}
+        width={153}
+        height={149}
         className="h-auto w-[180px] max-w-none lg:w-[220px]"
       />
     </motion.div>

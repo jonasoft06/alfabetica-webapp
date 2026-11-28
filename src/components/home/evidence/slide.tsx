@@ -56,7 +56,7 @@ export default function Slide({ project, onPrev, onNext }: SlideProps) {
               alt=""
               aria-hidden="true"
               width={40}
-              height={40}
+              height={50}
               unoptimized
               className="w-4 max-w-none md:w-5 xl:w-6"
             />
@@ -79,7 +79,7 @@ export default function Slide({ project, onPrev, onNext }: SlideProps) {
               alt=""
               aria-hidden="true"
               width={40}
-              height={40}
+              height={50}
               unoptimized
               className="w-4 max-w-none md:w-5 xl:w-6"
             />

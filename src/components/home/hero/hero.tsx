@@ -37,8 +37,8 @@ export default function Hero() {
               src="/svg/brand/underline-head.svg"
               alt=""
               aria-hidden="true"
-              width={380}
-              height={20}
+              width={306}
+              height={11}
               className="absolute -bottom-2 left-[14%] h-auto w-[92%] max-w-none lg:-bottom-3"
             />
           </span>
