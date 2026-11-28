@@ -5,6 +5,8 @@ import "./globals.css";
 import { SiteNavbar } from "@/components/layout/site-navbar";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { TypekitStylesheet } from "@/components/layout/typekit-stylesheet";
+import { AnalyticsScripts } from "@/components/analytics/analytics-scripts";
+import { CookieBanner } from "@/components/analytics/cookie-banner";
 
 const inter = Inter({
   variable: "--font-sans",
@@ -47,6 +49,8 @@ export default function RootLayout({
         <SiteNavbar />
         <main>{children}</main>
         <SiteFooter />
+        <CookieBanner />
+        <AnalyticsScripts />
       </body>
     </html>
   );

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export default function NotFound() {
@@ -6,15 +7,19 @@ export default function NotFound() {
       <div className="mx-auto flex max-w-7xl flex-col items-center text-center">
 
         <div className="relative flex h-64 w-64 mt-5 items-center justify-center lg:h-80 lg:w-80">
-          <img
+          <Image
             src="/svg/home/how-we-work/shape-left.svg"
             alt=""
+            width={512}
+            height={496}
             aria-hidden="true"
             className="absolute animate-slow-spin inset-0 h-full w-full"
           />
-          <img
+          <Image
             src="/svg/brand/character-illustration-work.svg"
             alt=""
+            width={146}
+            height={111}
             aria-hidden="true"
             className="relative w-32 lg:w-40"
           />

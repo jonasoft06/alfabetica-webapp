@@ -1,4 +1,5 @@
 // src/components/quote/form/radio-field.tsx
+import Image from "next/image";
 import {
   type Control,
   Controller,
@@ -103,9 +104,11 @@ export function RadioField<T extends FieldValues>({
                   </FieldLabel>
 
                   {illustrationSrc && (
-                    <img
+                    <Image
                       src={illustrationSrc}
                       alt=""
+                      width={100}
+                      height={115}
                       className="h-28 w-auto"
                     />
                   )}

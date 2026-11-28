@@ -7,7 +7,7 @@ type ToggleableLink = FooterLink & { enabled: boolean };
 
 const secondaryLinks: ToggleableLink[] = [
   { label: "FAQ", href: "#faq", enabled: false },
-  { label: "Aviso de privacidad", href: "#", enabled: false },
+  { label: "Aviso de privacidad", href: "/aviso-de-privacidad", enabled: true },
 ];
 
 export const enabledSecondaryLinks = secondaryLinks.filter(

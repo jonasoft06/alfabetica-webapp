@@ -2,10 +2,12 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useForm } from "react-hook-form";
 import { standardSchemaResolver } from "@hookform/resolvers/standard-schema";
 
 import { Button } from "@/components/ui/button";
+import { trackEvent } from "@/lib/analytics";
 
 import { quoteSchema, type QuoteFormValues } from "./schema";
 import {
@@ -59,6 +61,12 @@ export default function QuoteForm() {
       });
       throw new Error("Fallo el envío del formulario");
     }
+
+    trackEvent("generate_lead", {
+      form: "cotizador",
+      tipo_publicacion: values.tipoPublicacion,
+      ejemplares: values.ejemplares,
+    });
 
     form.reset();
   }
@@ -247,6 +255,15 @@ export default function QuoteForm() {
           >
             {form.formState.isSubmitting ? "Enviando..." : "Enviar formulario"}
           </Button>
+
+          <p className="max-w-md text-center text-xs text-alf-eerie-black">
+            Al enviar este formulario aceptas el tratamiento de tus datos conforme
+            a nuestro{" "}
+            <Link href="/aviso-de-privacidad" className="underline">
+              aviso de privacidad
+            </Link>
+            .
+          </p>
         </div>
       </form>
 
