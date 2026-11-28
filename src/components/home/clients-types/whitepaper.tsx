@@ -11,7 +11,7 @@ export default function Whitepaper() {
         src="/svg/home/clients-types/shape-bottom-paper.svg"
         alt=""
         width={320}
-        height={220}
+        height={293}
         className="absolute -bottom-72 left-10 hidden w-64 max-w-none lg:block xl:w-[600px]"
       />
 
@@ -20,7 +20,7 @@ export default function Whitepaper() {
         src="/svg/home/clients-types/illustration-clients.svg"
         alt=""
         width={180}
-        height={200}
+        height={183}
         className="absolute -bottom-3 z-60 right-[8%] hidden w-32 max-w-none lg:block xl:w-40"
       />
 

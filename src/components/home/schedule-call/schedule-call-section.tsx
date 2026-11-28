@@ -15,8 +15,8 @@ export function ScheduleCallSection() {
             src="/svg/brand/character-illustration.svg"
             alt=""
             aria-hidden="true"
-            width={120}
-            height={120}
+            width={153}
+            height={149}
             className="h-auto w-24 max-w-none shrink-0 md:w-00 lg:w-48"
           />
 
@@ -32,8 +32,8 @@ export function ScheduleCallSection() {
                 src="/svg/brand/underline-head.svg"
                 alt=""
                 aria-hidden="true"
-                width={140}
-                height={8}
+                width={306}
+                height={11}
                 className="absolute -bottom-1 left-0 h-auto w-full max-w-none"
               />
             </span>

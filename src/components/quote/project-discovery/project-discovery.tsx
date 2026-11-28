@@ -36,7 +36,7 @@ export default function ProjectDiscovery() {
           alt=""
           aria-hidden="true"
           width={120}
-          height={120}
+          height={116}
           unoptimized
           className="absolute top-1/2 z-0 w-[180%] max-w-none -translate-x-[35%] -translate-y-[50%]"
         />
@@ -83,8 +83,8 @@ export default function ProjectDiscovery() {
                 src="/svg/brand/underline-head.svg"
                 alt=""
                 aria-hidden="true"
-                width={120}
-                height={12}
+                width={306}
+                height={11}
                 unoptimized
                 className="absolute -bottom-1 left-0 h-auto w-full max-w-none"
               />

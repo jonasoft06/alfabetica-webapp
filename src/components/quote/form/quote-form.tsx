@@ -244,7 +244,7 @@ export default function QuoteForm() {
             alt=""
             aria-hidden="true"
             width={400}
-            height={400}
+            height={500}
             className="h-30 lg:h-40 w-full"
           />
 

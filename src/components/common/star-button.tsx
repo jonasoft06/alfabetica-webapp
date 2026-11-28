@@ -53,7 +53,7 @@ function StarButtonContent({
           alt=""
           aria-hidden="true"
           width={48}
-          height={24}
+          height={22}
           className="max-w-none"
         />
       </div>

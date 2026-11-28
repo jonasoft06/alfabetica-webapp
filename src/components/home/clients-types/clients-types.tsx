@@ -33,7 +33,7 @@ export default function ClientsTypes() {
         alt=""
         aria-hidden="true"
         width={140}
-        height={140}
+        height={146}
         unoptimized
         className="absolute left-[17%] top-25 hidden w-28 max-w-none xl:w-76 lg:block"
       />
