@@ -7,6 +7,7 @@ import { SiteFooter } from "@/components/layout/site-footer";
 import { TypekitStylesheet } from "@/components/layout/typekit-stylesheet";
 import { AnalyticsScripts } from "@/components/analytics/analytics-scripts";
 import { CookieBanner } from "@/components/analytics/cookie-banner";
+import { ScrollToTopOnNavigate } from "@/components/layout/scroll-to-top-on-navigate";
 
 const inter = Inter({
   variable: "--font-sans",
@@ -45,6 +46,7 @@ export default function RootLayout({
       </head>
       <body className="flex min-h-dvh flex-col">
         <TypekitStylesheet />
+        <ScrollToTopOnNavigate />
         <OrganizationJsonLd />
         <SiteNavbar />
         <main>{children}</main>
